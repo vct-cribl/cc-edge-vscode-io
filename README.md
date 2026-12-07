@@ -9,7 +9,7 @@ Copilot-specific log sources.
 ## Pack Components
 
 | Component | Type | Enabled | Description |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `vscode-logs` | File Monitor | Yes | VS Code application and extension logs (recursive) |
 | `vscode-settings` | File Monitor | No | VS Code user settings snapshots |
 | `vscode-extensions` | File Monitor | No | VS Code installed extensions inventory |
@@ -25,10 +25,10 @@ Copilot-specific log sources.
 
 Events leave this pack tagged with a `datatype` metadata field; Cribl Stream maps datatypes to
 Splunk sourcetypes/indexes per the table below. Knowledge objects for the sourcetypes ship in
-[VisiCore_TA_AI_Observability](https://github.com/JacobPEvans/VisiCore_TA_AI_Observability) (v0.2.0+).
+the companion AI observability TA (private) (v0.2.0+).
 
 | Input | Datatype | Splunk sourcetype | Index | TA support |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | `vscode-logs` | `vscode-logs` | `vscode:logs` | `vscode` | ✓ (0.2.0+) |
 | `vscode-settings` | `vscode-settings` | `vscode:settings` | `vscode` | ✓ (0.2.0+) |
 | `vscode-extensions` | `vscode-extensions` | `vscode:extensions` | `vscode` | ✓ (0.2.0+) |
@@ -40,7 +40,7 @@ Splunk sourcetypes/indexes per the table below. Knowledge objects for the source
 Set these environment variables before starting Cribl Edge:
 
 | Variable | Purpose | macOS | Linux | Windows |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | `VSCODE_HOME` | VS Code data directory | `~/Library/Application Support/Code` | `~/.config/Code` | `%APPDATA%\Code` |
 | `VSCODE_EXT_HOME` | User home directory | `/Users/<user>` | `/home/<user>` | `C:\Users\<user>` |
 
