@@ -25,7 +25,7 @@ Copilot-specific log sources.
 
 Events leave this pack tagged with a `datatype` metadata field; Cribl Stream maps datatypes to
 Splunk sourcetypes/indexes per the table below. Knowledge objects for the sourcetypes ship in
-[VisiCore_TA_AI_Observability](https://github.com/JacobPEvans/VisiCore_TA_AI_Observability) (v0.2.0+).
+the companion AI observability TA (private) (v0.2.0+).
 
 | Input | Datatype | Splunk sourcetype | Index | TA support |
 |---|---|---|---|---|
